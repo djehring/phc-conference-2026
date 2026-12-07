@@ -218,6 +218,9 @@ export const HAS_PROGRAMME = Object.values(PROGRAMME).some((sessions) => session
 // Christopher Palmer removed 12 Nov 2026 (David): he has withdrawn.
 // Patrick Holford added 26 Nov 2026 (David), with bio and photo from the 2025
 // conference site (PHCConference repo).
+// Robert Lustig, James Goolnik and Moira Newiss added 7 Dec 2026 (David),
+// confirmed in Steve and Shauna's "New sign ups" email. Sources are recorded
+// in specs/speakers/2027-december-additions.md.
 export const speakers2027: Speaker[] = [
   {
     id: 8,
@@ -248,6 +251,16 @@ export const speakers2027: Speaker[] = [
       "Dr David Cavan is a consultant endocrinologist who specialises in lifestyle as well as medical management of diabetes. He has international experience of developing lifestyle programmes and has written several books including ‘How to Reverse Type 2 diabetes and Prediabetes’ and ‘A guide to weight loss injections’.",
     initials: "DC",
     photo: "david-cavan.jpg",
+  },
+  {
+    id: 15,
+    name: "Dr James Goolnik BDS, MSc",
+    slug: "james-goolnik",
+    title: "Dentist, Founder of Optimal Dental Health and PHC Patron",
+    description:
+      "Dentist and educator who founded Optimal Dental Health. A former President of the British Academy of Cosmetic Dentistry, he lectures internationally on the mouth-body connection.",
+    initials: "JG",
+    photo: "james-goolnik.jpg",
   },
   {
     id: 13,
@@ -281,6 +294,26 @@ export const speakers2027: Speaker[] = [
     links: {
       university: "https://som.cuanschutz.edu/Profiles/Faculty/Profile/9426",
     },
+  },
+  {
+    id: 14,
+    name: "Professor Robert Lustig",
+    slug: "robert-lustig",
+    title: "Emeritus Professor of Paediatrics, University of California, San Francisco",
+    description:
+      "Paediatric endocrinologist whose research explores sugar, obesity, diabetes and metabolic health. Author of Fat Chance, The Hacking of the American Mind and Metabolical.",
+    initials: "RL",
+    photo: "robert-lustig.jpg",
+  },
+  {
+    id: 16,
+    name: "Moira Newiss",
+    slug: "moira-newiss",
+    title: "Nutritional Therapist, Health Coach and PHC Scientific Advisory Committee Member",
+    description:
+      "Former NHS manager specialising in ketogenic diets for mental health, with a particular interest in brain energy and mitochondria. A PHC Ambassador and organiser of the Scottish conference since its inception, she joined our Scientific Advisory Committee in 2025.",
+    initials: "MN",
+    photo: "moira-newiss.jpg",
   },
   {
     id: 3,
