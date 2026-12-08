@@ -217,7 +217,8 @@ export const HAS_PROGRAMME = Object.values(PROGRAMME).some((sessions) => session
 // Steve Bennett removed from the speaker list, 31 Oct 2026 (David).
 // Christopher Palmer removed 12 Nov 2026 (David): he has withdrawn.
 // Patrick Holford added 26 Nov 2026 (David), with bio and photo from the 2025
-// conference site (PHCConference repo).
+// conference site (PHCConference repo). Photo replaced 8 Dec 2026 with his
+// supplied portrait; provenance is in specs/speakers/patrick-holford.md.
 // Robert Lustig, James Goolnik and Moira Newiss added 7 Dec 2026 (David),
 // confirmed in Steve and Shauna's "New sign ups" email. Sources are recorded
 // in specs/speakers/2027-december-additions.md.
@@ -272,7 +273,7 @@ export const speakers2027: Speaker[] = [
     description:
       "Founder of the Food for the Brain Foundation and the Institute for Optimum Nutrition, and author of 48 books including The Optimum Nutrition Bible and Upgrade Your Brain.",
     initials: "PH",
-    photo: "patrick-holford.png",
+    photo: "patrick-holford-2026.webp",
   },
   {
     id: 10,
