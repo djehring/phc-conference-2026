@@ -303,6 +303,10 @@ export default function Home() {
             heading="Speakers"
             intro="Confirmed speakers for PHC Conference 2027, with more to be announced."
           />
+          {/* Book here too, so people don't have to scroll back up to the hero */}
+          <div className="flex justify-center px-4 pb-16 sm:pb-20">
+            <BookingButton />
+          </div>
         </div>
       )}
 
