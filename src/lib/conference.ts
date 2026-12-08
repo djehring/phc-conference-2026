@@ -221,6 +221,8 @@ export const HAS_PROGRAMME = Object.values(PROGRAMME).some((sessions) => session
 // Robert Lustig, James Goolnik and Moira Newiss added 7 Dec 2026 (David),
 // confirmed in Steve and Shauna's "New sign ups" email. Sources are recorded
 // in specs/speakers/2027-december-additions.md.
+// Paul Reynolds added 8 Dec 2026 (David), following Shauna's "New sign ups"
+// follow-up, using his previous conference biography and photo.
 export const speakers2027: Speaker[] = [
   {
     id: 8,
@@ -314,6 +316,16 @@ export const speakers2027: Speaker[] = [
       "Former NHS manager specialising in ketogenic diets for mental health, with a particular interest in brain energy and mitochondria. A PHC Ambassador and organiser of the Scottish conference since its inception, she joined our Scientific Advisory Committee in 2025.",
     initials: "MN",
     photo: "moira-newiss.jpg",
+  },
+  {
+    id: 17,
+    name: "Dr Paul Reynolds",
+    slug: "paul-reynolds",
+    title: "Professor of Cell Biology and Physiology, Brigham Young University",
+    description:
+      "Researches developmental and molecular biology, with a particular focus on pulmonary medicine. He holds a PhD in Developmental and Molecular Biology from the University of Cincinnati.",
+    initials: "PR",
+    photo: "paul-reynolds.jpg",
   },
   {
     id: 3,

@@ -17,3 +17,9 @@ Robert Lustig, James Goolnik and Moira Newiss were confirmed by David on 7 Decem
 
 - Biography adapted from PHC's [Empowering Better Health With Real Food Scottish conference](https://www.eventbrite.co.uk/e/empowering-better-health-with-real-food-tickets-1988836032110), 6 November 2026. The relative phrase “past 5 years” is omitted so the copy remains suitable for April 2027.
 - Photo reused from the main PHC website's `public/images/team/moira-newiss.jpg`, also used for her Scientific Advisory Committee profile. The Scottish event page currently retains its biography but does not expose an individual portrait.
+
+## Paul Reynolds
+
+- Confirmed by David on 8 December 2026 after Shauna's **New sign ups** follow-up that day at 12:23, explicitly requesting his addition. No 2027 session title or speaking time has been supplied.
+- Biography adapted from the previous conference profile in `src/lib/2026/data.ts` and `specs/speakers/dr-paul-reynolds.md`. His professor title and University of Cincinnati PhD were checked against the current [BYU faculty catalogue](https://catalog.byu.edu/pages/Nr5FfC4KpS93RpgAm9Qu).
+- Reuses the existing conference portrait at `public/images/speaker-photos/paul-reynolds.jpg`.
