@@ -15,6 +15,7 @@ import {
 import {
   ACCOMMODATION,
   AREA_STYLES,
+  BOOKING_URL,
   CONFERENCE_NAME,
   COOKERY_HOSTS,
   CONFERENCE_THEME,
@@ -25,6 +26,7 @@ import {
   COOKING_CLASS_BOOKING_URL,
   HAS_PROGRAMME,
   PROGRAMME,
+  TICKETS_HAVE_LAUNCHED,
   VENUE,
   VENUE_IMAGE,
   WARWICK_IMAGES,
@@ -179,8 +181,11 @@ export default function Home() {
                 <Clock className="h-4 w-4" aria-hidden="true" /> Tickets
               </dt>
               <dd className="mt-1 font-heading font-semibold text-phc-navy">
-                <a href="#tickets" className="underline underline-offset-2 hover:no-underline">
-                  On sale 11 November 2026
+                <a
+                  href={(TICKETS_HAVE_LAUNCHED && BOOKING_URL) || "#tickets"}
+                  className="underline underline-offset-2 hover:no-underline"
+                >
+                  {TICKETS_HAVE_LAUNCHED && BOOKING_URL ? "Book now" : "Ticket information"}
                 </a>
               </dd>
             </div>
@@ -419,7 +424,7 @@ export default function Home() {
 
           {/* Cookery masterclasses: the Caldesis host these and are not conference speakers */}
           {COOKERY_HOSTS.length > 0 && (
-            <div className="mt-10 grid gap-8 rounded-2xl border border-phc-navy/15 bg-white p-6 shadow-sm sm:p-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-center">
+            <div id="cookery-masterclasses" className="mt-10 grid scroll-mt-4 gap-8 rounded-2xl border border-phc-navy/15 bg-white p-6 shadow-sm sm:p-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-center">
               <div>
                 <ChefHat className="mb-4 h-7 w-7 text-phc-navy" aria-hidden="true" />
                 <p className="text-xs font-bold uppercase tracking-[0.15em] text-warm-grey">
@@ -485,9 +490,15 @@ export default function Home() {
             </ul>
           )}
 
-          <p className="mt-8 text-sm text-dark-grey">
-            We will share family activities and the full programme when tickets go on sale.
-          </p>
+          {COOKERY_HOSTS.length > 0 && (
+            <p className="mt-8 text-sm text-dark-grey">
+              Planning a family weekend? See the{" "}
+              <a href="#cookery-masterclasses" className="font-semibold text-phc-navy underline underline-offset-2 hover:no-underline">
+                Caldesi cookery masterclasses
+              </a>{" "}
+              for details and booking.
+            </p>
+          )}
         </div>
       </section>
 

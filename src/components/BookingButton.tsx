@@ -14,11 +14,11 @@ interface BookingButtonProps {
 /**
  * The main call to action.
  * - Before the sale date: "Tell me when tickets go on sale" (jumps to the alert form).
- * - After the sale date with a booking URL: "Book your place".
+ * - After the sale date with a booking URL: "Book now".
  * - After the sale date without a booking URL: "Booking opens shortly" (not a link).
  */
 export default function BookingButton({
-  bookLabel = "Book your place",
+  bookLabel = "Book now",
   href,
   className = "",
 }: BookingButtonProps) {
