@@ -19,7 +19,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 const SITE_TITLE = "PHC Conference 2027: Prevent the preventable, reverse the reversible";
 const SITE_DESCRIPTION =
-  "The Preventive Health Collaboration conference on preventing the diseases of modern life. Warwick Hall, Warwick, Saturday 10 and Sunday 11 April 2027. Tickets on sale 11 November 2026.";
+  "The Preventive Health Collaboration conference on preventing the diseases of modern life. Warwick Hall, Warwick, Saturday 10 and Sunday 11 April 2027. Tickets are on sale now. Book your place.";
 const OG_IMAGE = {
   url: "/images/og-conference-2027.png",
   width: 1200,

@@ -106,6 +106,9 @@ export const ACCOMMODATION: {
 // Tickets
 // ---------------------------------------------
 
+/** Sales have launched; render booking controls in the static export. */
+export const TICKETS_HAVE_LAUNCHED = true;
+
 /**
  * The moment the site switches from "coming soon" to "on sale".
  * Checked in the visitor's browser, so the static site flips without a redeploy.
